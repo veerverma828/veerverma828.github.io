@@ -17,6 +17,7 @@ export interface Project {
   tags: string[];
   keyHighlights: string[];
   category: 'AI Systems' | 'Full Stack' | 'Frontend' | 'Utility';
+  image?: string; // screenshot in public/, shown instead of the CSS mockup
   imagePlaceholder: string; // descriptive content to render a premium visual card graphic
 }
 

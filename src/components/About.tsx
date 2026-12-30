@@ -103,14 +103,14 @@ export default function About() {
                   <span className="text-emerald-500">veer@ai-station</span>:<span className="text-zinc-400">~$</span> cat about.txt
                 </div>
                 <p className="text-zinc-400 italic">
-                  "I'm an AI developer who ships full stack. I build web apps with generative AI built in: multi-agent workflows, RAG pipelines and LLM integrations, connected to robust full-stack production environments."
+                  "I'm an AI developer who ships full stack. I build web apps with generative AI built in: multi-agent workflows, RAG pipelines and LLM integrations, connected to full-stack web apps."
                 </p>
                 <div>
                   <span className="text-emerald-500 font-bold">veer@ai-station</span>:<span className="text-zinc-400">~$</span> ./get_info.sh
                 </div>
                 <div className="pl-2 sm:pl-4 space-y-1.5 text-zinc-400">
                   <p><span className="text-zinc-400">▸ Passionate_About:</span> ['Autonomous Agents', 'RAG & Vector Search', 'LLM Applications']</p>
-                  <p><span className="text-zinc-400">▸ Code_Philosophy:</span> ['Deterministic Reliability', 'Scalable AI Pipelines']</p>
+                  <p><span className="text-zinc-400">▸ Code_Philosophy:</span> ['Readable Code', 'Reliable Behaviour']</p>
                   <p><span className="text-zinc-400">▸ Current_Focus:</span> ['Multi-Agent Workflows', 'MCP Protocol', 'Fine-Tuning']</p>
                   <p><span className="text-zinc-400">▸ Status:</span> 'Open to GenAI and Full-Stack developer roles.'</p>
                 </div>
@@ -129,7 +129,7 @@ export default function About() {
               <span>Education &amp; Background</span>
             </h3>
             <p className="text-zinc-300 leading-relaxed text-base max-w-prose">
-              I graduated from <span className="font-semibold text-white">MIET, Meerut</span> with a Bachelor of Technology in CSE - Data Science &amp; AI, B.Tech CSE(DS). I focus on AI engineering and full-stack development, building intelligent coding assistants and RAG-based discovery pipelines. I prioritize reliable model execution, clean code, and intuitive user interfaces.
+              I graduated from <span className="font-semibold text-white">MIET, Meerut</span> with a Bachelor of Technology in CSE - Data Science &amp; AI, B.Tech CSE(DS). I focus on AI engineering and full-stack development, building RAG assistants and web apps. I care about clean code and interfaces that are easy to use.
             </p>
 
             {/* Stats Cards */}

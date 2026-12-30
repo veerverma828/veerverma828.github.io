@@ -47,14 +47,14 @@ export const skills: Skill[] = [
     techName: 'Generative AI / LLMs',
     category: 'genai',
     icon: 'Layers',
-    description: 'Generating vector representations of text for semantic similarity search and intelligent clustering.'
+    description: 'Generating vector representations of text for semantic similarity search and clustering.'
   },
   {
     name: 'Hybrid Search',
     techName: 'Generative AI / LLMs',
     category: 'genai',
     icon: 'Filter',
-    description: 'Blending dense semantic vector search with sparse keyword matching (BM25) for top-tier retrieval.'
+    description: 'Blending dense semantic vector search with sparse keyword matching (BM25) for better retrieval.'
   },
   {
     name: 'Grounding & Citations',
@@ -251,7 +251,7 @@ export const skills: Skill[] = [
     techName: 'AI Application Development',
     category: 'appdev',
     icon: 'Zap',
-    description: 'Modern, high-performance asynchronous web framework for building production AI REST APIs.'
+    description: 'Asynchronous Python web framework for AI REST APIs.'
   },
   {
     name: 'REST APIs & SSE',
@@ -308,39 +308,38 @@ export const skills: Skill[] = [
 
 export const projects: Project[] = [
   {
-    id: 'media-streamer',
-    title: 'Media Discovery and Streaming Platform',
+    id: 'querywise',
+    title: 'Querywise - AI Research Agent',
     category: 'AI Systems',
-    description: 'A full-stack media discovery and streaming app: browse movies and series, pick an episode, and stream through your own debrid account.',
-    liveUrl: 'https://torrent-gamma.vercel.app',
-    githubUrl: 'https://github.com/veerverma828/Media-discovery-streaming-platform',
-    tags: ['React', 'Node.js', 'Express', 'Cinemeta API', 'Trakt Sync'],
+    description: 'A local-first agentic RAG assistant that answers from your documents and the live web, shows its work step by step, and asks for your approval before it acts.',
+    githubUrl: 'https://github.com/veerverma828/AI-Assistant-Querywise',
+    tags: ['Agentic RAG', 'Ollama', 'FastAPI', 'React', 'ChromaDB', 'SSE Streaming'],
     keyHighlights: [
-      'Trending and genre rows with a featured carousel',
-      'One search box for movies and series',
-      'Season and episode navigation with ratings',
-      'Real-Debrid and Torbox support using your own API key',
-      'Continue watching and Trakt sync',
-      'Responsive desktop and phone layouts'
+      'Document Q&A with sources over PDFs and text files',
+      'ReAct-style agent with 6 tools, including document and web search',
+      'Live step-by-step agent trace streamed over Server-Sent Events',
+      'Human-in-the-loop approval before saving reports',
+      'Runs fully local: Qwen 2.5 7B and embeddings via Ollama, vectors in ChromaDB'
     ],
-    imagePlaceholder: 'movie-discovery'
+    image: '/projects/querywise.webp',
+    imagePlaceholder: 'querywise'
   },
   {
-    id: 'resume-maker',
-    title: 'ResumeCraft - A Resume Maker',
-    category: 'AI Systems',
-    description: 'A visual resume builder with live preview, multiple templates, a rule-based ATS score and PDF export.',
-    liveUrl: 'https://veerverma828.github.io/Resume-Maker/',
-    githubUrl: 'https://github.com/veerverma828/Resume-Maker',
-    tags: ['React', 'ATS Scoring', 'PDF Export', 'Express'],
+    id: 'aggrify',
+    title: 'Aggrify - Grocery Price Comparison',
+    description: 'Scrapes grocery prices from 5 quick-commerce stores at once, streams results as they arrive, and includes a Gemini shopping assistant.',
+    githubUrl: 'https://github.com/veerverma828/Aggrify',
+    tags: ['React', 'Express', 'Playwright', 'Gemini', 'SSE Streaming'],
     keyHighlights: [
-      'Form editor with live side-by-side preview',
-      'ATS score with section-wise feedback',
-      'Multiple resume templates and style controls',
-      'Print-ready PDF export',
-      'Mobile-friendly editable workspace'
+      '5 stores scraped concurrently: Blinkit, Zepto, Instamart, JioMart, Flipkart',
+      'Results stream to the UI over Server-Sent Events',
+      'Matches the same product across stores by name and unit',
+      'Gemini assistant for basket optimization',
+      'Flags discounts above 70% as suspicious'
     ],
-    imagePlaceholder: 'resume-builder'
+    category: 'AI Systems',
+    image: '/projects/aggrify.webp',
+    imagePlaceholder: 'aggrify'
   },
   {
     id: 'nova-share',
@@ -357,7 +356,26 @@ export const projects: Project[] = [
       'Chat, clipboard sharing and transfer history',
       'Web app and Android app from one codebase'
     ],
+    image: '/projects/novashare.webp',
     imagePlaceholder: 'nova-share'
+  },
+  {
+    id: 'resume-maker',
+    title: 'ResumeCraft - A Resume Maker',
+    category: 'AI Systems',
+    description: 'A visual resume builder with live preview, multiple templates, a rule-based ATS score and PDF export.',
+    liveUrl: 'https://veerverma828.github.io/Resume-Maker/',
+    githubUrl: 'https://github.com/veerverma828/Resume-Maker',
+    tags: ['React', 'ATS Scoring', 'PDF Export', 'Express'],
+    keyHighlights: [
+      'Form editor with live side-by-side preview',
+      'ATS score with section-wise feedback',
+      'Multiple resume templates and style controls',
+      'Print-ready PDF export',
+      'Mobile-friendly editable workspace'
+    ],
+    image: '/projects/resumecraft.webp',
+    imagePlaceholder: 'resume-builder'
   },
   {
     id: 'doc-booking',
@@ -377,20 +395,21 @@ export const projects: Project[] = [
     imagePlaceholder: 'doctor-booking'
   },
   {
-    id: 'querywise',
-    title: 'Querywise - AI Research Agent',
+    id: 'media-streamer',
+    title: 'Media Discovery and Streaming Platform',
     category: 'AI Systems',
-    description: 'A local-first agentic RAG assistant that answers from your documents and the live web, shows its work step by step, and asks for your approval before it acts.',
-    githubUrl: 'https://github.com/veerverma828/AI-Assistant-Querywise',
-    tags: ['Agentic RAG', 'Ollama', 'FastAPI', 'React', 'ChromaDB', 'SSE Streaming'],
+    description: 'A full-stack movie and series discovery app with search, episode navigation and continue-watching.',
+    liveUrl: 'https://torrent-gamma.vercel.app',
+    githubUrl: 'https://github.com/veerverma828/Media-discovery-streaming-platform',
+    tags: ['React', 'Node.js', 'Express', 'Cinemeta API', 'Trakt Sync'],
     keyHighlights: [
-      'Grounded document Q&A with sources over PDFs and text files',
-      'ReAct-style agent choosing between document search, web search and report tools',
-      'Live step-by-step agent trace streamed over Server-Sent Events',
-      'Human-in-the-loop approval before saving reports',
-      'Runs fully local: Qwen 2.5 7B and embeddings via Ollama, vectors in ChromaDB'
+      'Trending and genre rows with a featured carousel',
+      'One search box for movies and series',
+      'Season and episode navigation with ratings',
+      'Continue watching and Trakt sync',
+      'Responsive desktop and phone layouts'
     ],
-    imagePlaceholder: 'querywise'
+    imagePlaceholder: 'movie-discovery'
   }
 ];
 
@@ -441,11 +460,8 @@ export const achievements: Achievement[] = [
       'Agent Skills'
     ],
     keyPoints: [
-      'Vibe Coding: Built complete software by guiding AI in everyday conversational English.',
-      'Smart Digital Helpers: Created AI agents that take actions, use tools, and handle multi-step tasks.',
-      'Memory & Tool Calling: Taught agents how to connect to web tools and remember past user interactions.',
-      'Safety & Testing: Put safety guardrails and automated tests in place so AI acts accurately and responsibly.',
-      'Real-World Ready: Launched and monitored production AI apps using Python and Google AI Studio.'
+      'Built AI agents that use tools, keep context and handle multi-step tasks.',
+      'Added safety guardrails and automated tests, using Python and Google AI Studio.'
     ]
   }
 ];
@@ -471,7 +487,7 @@ export const timelineEvents: TimelineEvent[] = [
     year: '2023',
     title: 'Backend Systems & API Engineering',
     subtitle: 'Node, Express & MongoDB',
-    description: 'Engineered robust backends with Express, JWT authentication, MongoDB schema validation pipelines, and RESTful API endpoints.',
+    description: 'Built backends with Express, JWT authentication, MongoDB schema validation pipelines, and RESTful API endpoints.',
     icon: 'Layers',
     type: 'skill'
   },
@@ -506,7 +522,7 @@ export const whyWorkWithMe = [
   },
   {
     title: 'LLM Orchestration',
-    description: 'I seamlessly integrate Gemini, Claude, and OpenAI models with function calling and structured outputs.',
+    description: 'I integrate Gemini, Claude, and OpenAI models with function calling and structured outputs.',
     icon: 'Cpu',
   },
   {
@@ -521,7 +537,7 @@ export const whyWorkWithMe = [
   },
   {
     title: 'System Optimization',
-    description: 'I optimize AI request latency, debounced searches, and API rate limits for seamless user experiences.',
+    description: 'I optimize AI request latency, debounced searches, and API rate limits to keep apps responsive.',
     icon: 'CheckCircle2',
   },
 ];

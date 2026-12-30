@@ -12,7 +12,7 @@ const DISMISS_KEY = 'bot-dismissed';
 const hints: Record<string, string> = {
   about: "That's me. Nice to meet you.",
   skills: 'Skills across AI domains.',
-  projects: 'Every card links to live demo and code.',
+  projects: 'Every card links to its code.',
   education: 'B.Tech CSE (DS), CGPA 7.72.',
   'why-work-with-me': 'What I bring to a team.',
   'tech-stack': 'The tools I build with.',

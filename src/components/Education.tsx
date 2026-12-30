@@ -162,11 +162,11 @@ export default function Education() {
                         {ach.description}
                       </p>
 
-                      {/* Layman Key Highlights */}
+                      {/* Key highlights */}
                       {ach.keyPoints && ach.keyPoints.length > 0 && (
                         <div className="mt-4 pt-3 border-t border-white/10 space-y-2">
                           <span className="text-[11px] font-mono font-bold text-emerald-400 uppercase tracking-widest block mb-2">
-                            What I Learned (Layman Terms):
+                            What I Learned:
                           </span>
                           {ach.keyPoints.map((point, pIdx) => (
                             <div key={pIdx} className="flex items-start space-x-2 text-sm text-zinc-300">

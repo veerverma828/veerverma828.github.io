@@ -166,10 +166,10 @@ export default function Skills() {
             viewport={{ once: true }}
             className="text-4xl sm:text-5xl md:text-6xl font-extrabold tracking-tighter text-white leading-[1]"
           >
-            Core technical <span className="text-emerald-500">arsenal</span>
+            Technical <span className="text-emerald-500">skills</span>
           </motion.h2>
           <p className="text-zinc-300 mt-5 max-w-2xl mx-auto text-base leading-relaxed">
-            Directly from verified technical expertise across Generative AI, autonomous agents, evaluation benchmarks, LLM engineering, application development, and security.
+            Tools and techniques across generative AI, agents, evaluation, app development and security.
           </p>
           <div className="w-16 h-[2px] bg-emerald-500 mx-auto mt-6" />
         </div>
