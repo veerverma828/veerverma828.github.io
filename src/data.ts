@@ -311,17 +311,17 @@ export const projects: Project[] = [
     id: 'media-streamer',
     title: 'Media Discovery and Streaming Platform',
     category: 'AI Systems',
-    description: 'An AI-powered media intelligence platform integrating LLM content summarization, semantic search, multi-source content lookup, and debounced query management.',
+    description: 'A full-stack media discovery and streaming app: browse movies and series, pick an episode, and stream through your own debrid account.',
     liveUrl: 'https://torrent-gamma.vercel.app',
     githubUrl: 'https://github.com/veerverma828/Media-discovery-streaming-platform',
-    tags: ['LLM Summarization', 'Vector Search', 'React', 'Node.js', 'Express', 'TMDb API'],
+    tags: ['React', 'Node.js', 'Express', 'Cinemeta API', 'Trakt Sync'],
     keyHighlights: [
-      'AI-driven content recommendations & episode intelligence',
-      'Debounced semantic query pipeline optimizing API calls',
-      'Multi-source aggregation & automated metadata extraction',
-      'Real-time source resolution',
-      'Smart IMDb & rating analytics integration',
-      'High-performance responsive UI'
+      'Trending and genre rows with a featured carousel',
+      'One search box for movies and series',
+      'Season and episode navigation with ratings',
+      'Real-Debrid and Torbox support using your own API key',
+      'Continue watching and Trakt sync',
+      'Responsive desktop and phone layouts'
     ],
     imagePlaceholder: 'movie-discovery'
   },
@@ -329,15 +329,15 @@ export const projects: Project[] = [
     id: 'resume-maker',
     title: 'ResumeCraft - A Resume Maker',
     category: 'AI Systems',
-    description: 'An intelligent visual resume architect with AI optimization recommendations, instant ATS formatting checks, and live PDF exports.',
+    description: 'A visual resume builder with live preview, multiple templates, a rule-based ATS score and PDF export.',
     liveUrl: 'https://veerverma828.github.io/Resume-Maker/',
     githubUrl: 'https://github.com/veerverma828/Resume-Maker',
-    tags: ['React', 'AI Optimization', 'Tailwind CSS', 'ATS Scoring', 'PDF Export'],
+    tags: ['React', 'ATS Scoring', 'PDF Export', 'Express'],
     keyHighlights: [
-      'Interactive form input with live side-by-side render preview',
-      'AI text enhancement & ATS readability scoring',
-      'Pre-formatted standard professional templates',
-      'Instant vector-perfect PDF generation & export',
+      'Form editor with live side-by-side preview',
+      'ATS score with section-wise feedback',
+      'Multiple resume templates and style controls',
+      'Print-ready PDF export',
       'Mobile-friendly editable workspace'
     ],
     imagePlaceholder: 'resume-builder'
@@ -346,16 +346,16 @@ export const projects: Project[] = [
     id: 'nova-share',
     title: 'Nova Share - A File Sharing Platform',
     category: 'Utility',
-    description: 'A peer-to-peer file transfer system featuring automated AI file content classification, instant document summaries, and secure links.',
+    description: 'A peer-to-peer file sharing app that sends files directly between devices over an encrypted WebRTC connection.',
     liveUrl: 'https://veerverma828.github.io/novashare/',
     githubUrl: 'https://github.com/veerverma828/novashare',
-    tags: ['JavaScript', 'AI Auto-Tagging', 'P2P Sharing', 'Web API', 'Responsive UI'],
+    tags: ['React', 'WebRTC', 'PeerJS', 'Capacitor'],
     keyHighlights: [
-      'Instant P2P file transfer with zero size restrictions',
-      'AI auto-tagging and neural document classification',
-      'Encrypted link generation & room QR code sharing',
-      'Lightweight high-performance client interface',
-      'Responsive design across mobile and desktop devices'
+      'Direct device-to-device transfer, no size limits',
+      'Room code and QR pairing',
+      'Files, whole folders and text notes',
+      'Chat, clipboard sharing and transfer history',
+      'Web app and Android app from one codebase'
     ],
     imagePlaceholder: 'nova-share'
   },
@@ -363,16 +363,16 @@ export const projects: Project[] = [
     id: 'doc-booking',
     title: 'Doctor Appointment Booking System',
     category: 'AI Systems',
-    description: 'Healthcare platform with AI-guided patient symptom triage, dynamic doctor scheduling, and automated clinical log summaries.',
+    description: 'A doctor appointment booking platform with separate patient, doctor and admin roles.',
     liveUrl: 'https://myproject-sljk.onrender.com',
     githubUrl: 'https://github.com/veerverma828/DocBook',
-    tags: ['MERN Stack', 'AI Symptom Triage', 'MongoDB', 'Node.js', 'Express', 'React'],
+    tags: ['MERN Stack', 'MongoDB', 'Express', 'React', 'Node.js', 'JWT Auth'],
     keyHighlights: [
-      'AI patient symptom triage & intake assistant',
-      'Dynamic doctor dashboard for logs & status tracking',
-      'Automated patient appointment scheduling & reminders',
-      'Custom practitioner profile management',
-      'Real-time slot availability toggles'
+      'Patient, doctor and admin dashboards',
+      'Admin approval for doctor applications',
+      'Slot availability check before booking',
+      'Appointment status updates with in-app notifications',
+      'Doctor profile management'
     ],
     imagePlaceholder: 'doctor-booking'
   },

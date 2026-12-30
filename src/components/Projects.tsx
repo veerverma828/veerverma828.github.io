@@ -257,7 +257,7 @@ export default function Projects() {
             Featured <span className="text-emerald-500">projects</span>
           </motion.h2>
           <p className="text-zinc-300 mt-5 max-w-2xl mx-auto text-base leading-relaxed">
-            Here are key AI systems and intelligent applications I have engineered, focusing on agentic workflows, LLM orchestration, vector search, and robust software architecture.
+            Projects I have built, from a local agentic RAG assistant to full-stack streaming, file sharing and booking apps.
           </p>
           <div className="w-16 h-[2px] bg-emerald-500 mx-auto mt-6" />
         </div>
