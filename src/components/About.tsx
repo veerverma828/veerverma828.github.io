@@ -40,17 +40,17 @@ export default function About() {
         </div>
 
         {/* Story & Statistics Grid */}
-        <div className="grid grid-cols-1 sm:grid-cols-[minmax(0,0.82fr)_minmax(0,1.18fr)] gap-3 sm:gap-6 lg:grid-cols-12 lg:gap-x-16 lg:gap-y-8 items-start">
+        <div className="grid grid-cols-[minmax(0,0.82fr)_minmax(0,1.18fr)] gap-3 sm:gap-6 lg:grid-cols-12 lg:gap-x-16 lg:gap-y-8 items-start">
           
           {/* Portrait + terminal: their own row on phones so the sticky portrait cannot outlive it */}
-          <div className="sm:col-span-2 grid grid-cols-1 sm:grid-cols-[minmax(0,0.82fr)_minmax(0,1.18fr)] gap-3 sm:gap-6 items-start lg:contents">
+          <div className="col-span-2 grid grid-cols-[minmax(0,0.82fr)_minmax(0,1.18fr)] gap-3 sm:gap-6 items-start lg:contents">
           {/* Left Column: Portrait */}
           <motion.figure
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 0.6 }}
-            className="w-full max-sm:max-w-[260px] max-sm:mx-auto sm:max-lg:sticky sm:max-lg:top-20 lg:col-span-5 lg:row-span-2 lg:max-w-xs xl:max-w-sm [@media(min-width:1024px)_and_(min-height:680px)]:sticky [@media(min-width:1024px)_and_(min-height:680px)]:top-28"
+            className="w-full max-lg:sticky max-lg:top-20 lg:col-span-5 lg:row-span-2 lg:max-w-xs xl:max-w-sm [@media(min-width:1024px)_and_(min-height:680px)]:sticky [@media(min-width:1024px)_and_(min-height:680px)]:top-28"
           >
             <div className="border border-white/10 bg-zinc-900/40 p-2 sm:p-3 shadow-xl">
               <div className="relative overflow-hidden rounded-md bg-zinc-900">
@@ -124,7 +124,7 @@ export default function About() {
           </div>
 
           {/* Key Professional Stats Grid */}
-          <div className="sm:col-span-2 lg:col-span-7 space-y-6 mt-4 lg:mt-0">
+          <div className="col-span-2 lg:col-span-7 space-y-6 mt-4 lg:mt-0">
             <h3 className="text-xl font-bold text-white flex items-center space-x-2 tracking-tight">
               <span>Education &amp; Background</span>
             </h3>
