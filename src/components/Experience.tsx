@@ -8,16 +8,16 @@ const jobs = [
     detail: 'Trained in full-stack web development and applied it by building hands-on frontend and backend projects, using AI tools to speed up development.',
   },
   {
-    role: 'Web Developer',
-    company: 'Chetu',
-    period: 'Feb 2025 – Jun 2025',
-    detail: 'Developed and maintained features across the frontend and backend of a job portal application.',
-  },
-  {
     role: 'Full-Stack Developer',
     company: 'Freelance',
     period: 'Contract',
     detail: 'Contract projects that convert existing WordPress sites into modern web applications built with React and Vite.',
+  },
+  {
+    role: 'Web Developer',
+    company: 'Chetu',
+    period: 'Feb 2025 – Jun 2025',
+    detail: 'Developed and maintained features across the frontend and backend of a job portal application.',
   },
 ];
 
