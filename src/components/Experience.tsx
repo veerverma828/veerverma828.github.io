@@ -4,7 +4,7 @@ const jobs = [
   {
     role: 'Full-Stack Training',
     company: 'LTM',
-    period: 'May 2026 – Jun 2026',
+    period: 'May 2026',
     detail: 'Trained in full-stack web development and applied it by building hands-on frontend and backend projects, using AI tools to speed up development.',
   },
   {
