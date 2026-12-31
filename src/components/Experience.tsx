@@ -2,6 +2,12 @@ import { Briefcase } from 'lucide-react';
 
 const jobs = [
   {
+    role: 'Full-Stack Training',
+    company: 'LTM',
+    period: 'May 2026 – Jun 2026',
+    detail: 'Trained in full-stack web development and applied it by building hands-on frontend and backend projects, using AI tools to speed up development.',
+  },
+  {
     role: 'Web Developer',
     company: 'Chetu',
     period: 'Feb 2025 – Jun 2025',
@@ -25,12 +31,12 @@ export default function Experience() {
             <span>Where I have worked</span>
           </span>
           <h2 className="text-3xl sm:text-5xl font-black tracking-tight text-white">
-            Work <span className="text-emerald-500">experience</span>
+            Experience &amp; <span className="text-emerald-500">training</span>
           </h2>
           <div className="w-16 h-[2px] bg-emerald-500 mx-auto mt-6" />
         </div>
 
-        <ul className="grid grid-cols-1 md:grid-cols-2 gap-6 max-w-5xl mx-auto">
+        <ul className="grid grid-cols-1 md:grid-cols-3 gap-6 max-w-6xl mx-auto">
           {jobs.map((job) => (
             <li key={job.company} className="bg-[#0b0b0b] border border-white/5 p-6">
               <p className="text-[11px] font-mono font-bold uppercase tracking-widest text-zinc-400">{job.period}</p>

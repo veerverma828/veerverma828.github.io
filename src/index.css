@@ -206,7 +206,7 @@ main > section#contact { contain-intrinsic-size: auto 801px; }
 }
 @media (max-width: 639px) {
   main > section#about { contain-intrinsic-size: auto 1706px; }
-  main > section#experience { contain-intrinsic-size: auto 800px; }
+  main > section#experience { contain-intrinsic-size: auto 1100px; }
   main > section#skills { contain-intrinsic-size: auto 2290px; }
   main > section#projects { contain-intrinsic-size: auto 3460px; }
   main > section#education { contain-intrinsic-size: auto 1744px; }
