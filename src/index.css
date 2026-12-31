@@ -212,6 +212,11 @@ main > section#contact { contain-intrinsic-size: auto 801px; }
   main > section#contact { contain-intrinsic-size: auto 1503px; }
 }
 
+/* Set before a jump to a section: every section needs its real height, or the scroll lands off target. */
+html.cv-off main > section:not(#hero) { content-visibility: visible; }
+
+h1, h2 { text-wrap: balance; }
+
 /* The docked bot gets out of the way while the WhatsApp button owns the corner. */
 .bot-dock { transition: opacity 0.2s ease, visibility 0.2s; }
 html[data-wa] .bot-dock { opacity: 0; visibility: hidden; pointer-events: none; }

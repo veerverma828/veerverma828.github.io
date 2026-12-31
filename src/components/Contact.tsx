@@ -164,8 +164,8 @@ export default function Contact() {
                     aria-label={`Email ${personalInfo.email}`}
                   >
                     <span className="block text-[11px] font-black uppercase text-zinc-400 tracking-widest font-mono">Email</span>
-                    <span className="block text-sm font-semibold text-white group-hover:text-emerald-400 transition-colors truncate">
-                      {personalInfo.email}
+                    <span className="block text-sm font-semibold text-white group-hover:text-emerald-400 transition-colors break-words">
+                      {personalInfo.email.split('@')[0]}<wbr />@{personalInfo.email.split('@')[1]}
                     </span>
                   </a>
                   <button
@@ -175,7 +175,7 @@ export default function Contact() {
                     className="shrink-0 min-h-[44px] px-3 flex items-center gap-1.5 text-[11px] font-mono font-bold uppercase bg-emerald-500/10 hover:bg-emerald-500/20 text-emerald-400 border border-emerald-500/30 transition-colors cursor-pointer"
                   >
                     {copiedEmail ? <Check className="w-3.5 h-3.5" /> : <Copy className="w-3.5 h-3.5" />}
-                    <span>{copiedEmail ? 'Copied' : 'Copy'}</span>
+                    <span className="max-sm:hidden">{copiedEmail ? 'Copied' : 'Copy'}</span>
                   </button>
                 </li>
 
@@ -351,7 +351,7 @@ export default function Contact() {
                           onChange={handleInputChange}
                           placeholder="Your Name"
                           disabled={status === 'submitting'}
-                          className="w-full px-4 py-3 bg-zinc-950 border border-white/5 rounded-none text-xs text-white placeholder-zinc-500 focus:outline-none focus:border-emerald-500 transition-colors font-mono"
+                          className="w-full px-4 py-3 bg-zinc-950 border border-white/5 rounded-none text-base lg:text-xs text-white placeholder-zinc-500 focus:outline-none focus:border-emerald-500 transition-colors font-mono"
                         />
                       </div>
 
@@ -368,7 +368,7 @@ export default function Contact() {
                           onChange={handleInputChange}
                           placeholder="your.email@example.com"
                           disabled={status === 'submitting'}
-                          className="w-full px-4 py-3 bg-zinc-950 border border-white/5 rounded-none text-xs text-white placeholder-zinc-500 focus:outline-none focus:border-emerald-500 transition-colors font-mono"
+                          className="w-full px-4 py-3 bg-zinc-950 border border-white/5 rounded-none text-base lg:text-xs text-white placeholder-zinc-500 focus:outline-none focus:border-emerald-500 transition-colors font-mono"
                         />
                       </div>
                     </div>
@@ -384,7 +384,7 @@ export default function Contact() {
                         onChange={handleInputChange}
                         placeholder="e.g., Job Opportunity"
                         disabled={status === 'submitting'}
-                        className="w-full px-4 py-3 bg-zinc-950 border border-white/5 rounded-none text-xs text-white placeholder-zinc-500 focus:outline-none focus:border-emerald-500 transition-colors font-mono"
+                        className="w-full px-4 py-3 bg-zinc-950 border border-white/5 rounded-none text-base lg:text-xs text-white placeholder-zinc-500 focus:outline-none focus:border-emerald-500 transition-colors font-mono"
                       />
                     </div>
 
@@ -400,7 +400,7 @@ export default function Contact() {
                         onChange={handleInputChange}
                         placeholder="Type your message here..."
                         disabled={status === 'submitting'}
-                        className="w-full px-4 py-3 bg-zinc-950 border border-white/5 rounded-none text-xs text-white placeholder-zinc-500 focus:outline-none focus:border-emerald-500 transition-colors font-mono resize-none"
+                        className="w-full px-4 py-3 bg-zinc-950 border border-white/5 rounded-none text-base lg:text-xs text-white placeholder-zinc-500 focus:outline-none focus:border-emerald-500 transition-colors font-mono resize-none"
                       />
                     </div>
 

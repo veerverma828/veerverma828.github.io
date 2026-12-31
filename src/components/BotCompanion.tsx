@@ -179,7 +179,7 @@ export default function BotCompanion() {
             onClick={jumpToContact}
             aria-label="Contact Veer Verma"
             title="Say hello"
-            className="group block w-[64px] h-[64px] md:w-[92px] md:h-[92px] rounded-full overflow-hidden border border-emerald-500/40 hover:border-emerald-400 bg-zinc-950/85 backdrop-blur shadow-[0_10px_40px_-10px_rgba(16,185,129,0.5)] cursor-pointer transition-colors"
+            className="group block w-[52px] h-[52px] md:w-[92px] md:h-[92px] rounded-full overflow-hidden border border-emerald-500/40 hover:border-emerald-400 bg-zinc-950/85 backdrop-blur shadow-[0_10px_40px_-10px_rgba(16,185,129,0.5)] cursor-pointer transition-colors"
           >
             <Canvas
               dpr={[1, 1.5]}

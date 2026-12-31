@@ -96,7 +96,7 @@ export default function Header({ onOpenResume }: HeaderProps) {
           </a>
 
           {/* Desktop Nav Items */}
-          <nav aria-label="Primary" className="hidden md:flex items-center space-x-1 lg:space-x-2">
+          <nav aria-label="Primary" className="hidden lg:flex items-center space-x-1 lg:space-x-2">
             {navItems.map((item) => (
               <a
                 key={item.name}
@@ -122,7 +122,7 @@ export default function Header({ onOpenResume }: HeaderProps) {
           </nav>
 
           {/* Right actions */}
-          <div className="hidden md:flex items-center space-x-4">
+          <div className="hidden lg:flex items-center space-x-4">
             {/* Social icons */}
             <a
               href={personalInfo.github}
@@ -157,7 +157,7 @@ export default function Header({ onOpenResume }: HeaderProps) {
           </div>
 
           {/* Mobile menu toggle */}
-          <div className="flex items-center space-x-3 md:hidden">
+          <div className="flex items-center space-x-3 lg:hidden">
             {/* Menu icon */}
             <button
               onClick={() => setIsOpen(!isOpen)}
@@ -183,7 +183,7 @@ export default function Header({ onOpenResume }: HeaderProps) {
             exit={{ opacity: 0, y: -8 }}
             transition={{ duration: 0.2, ease: 'easeInOut' }}
             id="mobile-menu"
-            className="md:hidden bg-[#0c0c0c] border-b border-white/10"
+            className="lg:hidden bg-[#0c0c0c] border-b border-white/10"
           >
             <div className="px-4 pt-2 pb-6 space-y-2">
               {navItems.map((item) => (

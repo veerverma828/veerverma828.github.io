@@ -52,6 +52,17 @@ export default function App() {
     return () => window.removeEventListener('scroll', check);
   }, []);
 
+  // Runs before the link's own click handler, so scroll targets are measured with real section heights.
+  useEffect(() => {
+    const measureAll = (e: MouseEvent) => {
+      if ((e.target as Element).closest('a[href^="#"], .bot-dock button')) {
+        document.documentElement.classList.add('cv-off');
+      }
+    };
+    document.addEventListener('click', measureAll, true);
+    return () => document.removeEventListener('click', measureAll, true);
+  }, []);
+
   return (
     <MotionConfig reducedMotion="user">
     <div className="min-h-screen font-sans bg-[#050505] text-white antialiased overflow-x-clip selection:bg-emerald-500 selection:text-black">
