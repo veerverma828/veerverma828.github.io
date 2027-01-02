@@ -48,6 +48,26 @@ export const projects: Project[] = [
     imagePlaceholder: 'querywise'
   },
   {
+    id: 'media-streamer',
+    title: 'Media Discovery and Streaming Platform',
+    category: 'AI Systems',
+    description: 'A full-stack movie and series discovery app with search, episode navigation and continue-watching.',
+    liveUrl: 'https://torrent-gamma.vercel.app',
+    githubUrl: 'https://github.com/veerverma828/Media-discovery-streaming-platform',
+    tags: ['React', 'Node.js', 'Express', 'Cinemeta API', 'Trakt Sync'],
+    keyHighlights: [
+      'Trending and genre rows with a featured carousel',
+      'One search box for movies and series',
+      'Season and episode navigation with ratings',
+      'Continue watching and Trakt sync',
+      'Responsive desktop and phone layouts'
+    ],
+    image: '/projects/media.webp',
+    imageBg: '#000000',
+    imageSize: [900, 511],
+    imagePlaceholder: 'movie-discovery'
+  },
+  {
     id: 'nova-share',
     title: 'Nova Share - A File Sharing Platform',
     category: 'Utility',
@@ -66,26 +86,6 @@ export const projects: Project[] = [
     imageBg: '#04050c',
     imageSize: [900, 563],
     imagePlaceholder: 'nova-share'
-  },
-  {
-    id: 'resume-maker',
-    title: 'ResumeCraft - A Resume Maker',
-    category: 'AI Systems',
-    description: 'A visual resume builder with live preview, multiple templates, a rule-based ATS score and PDF export.',
-    liveUrl: 'https://veerverma828.github.io/Resume-Maker/',
-    githubUrl: 'https://github.com/veerverma828/Resume-Maker',
-    tags: ['React', 'ATS Scoring', 'PDF Export', 'Express'],
-    keyHighlights: [
-      'Form editor with live side-by-side preview',
-      'ATS score with section-wise feedback',
-      'Multiple resume templates and style controls',
-      'Print-ready PDF export',
-      'Mobile-friendly editable workspace'
-    ],
-    image: '/projects/resumecraft.webp',
-    imageBg: '#0a0c17',
-    imageSize: [900, 527],
-    imagePlaceholder: 'resume-builder'
   },
   {
     id: 'doc-booking',
@@ -109,26 +109,6 @@ export const projects: Project[] = [
     imagePlaceholder: 'doctor-booking'
   },
   {
-    id: 'media-streamer',
-    title: 'Media Discovery and Streaming Platform',
-    category: 'AI Systems',
-    description: 'A full-stack movie and series discovery app with search, episode navigation and continue-watching.',
-    liveUrl: 'https://torrent-gamma.vercel.app',
-    githubUrl: 'https://github.com/veerverma828/Media-discovery-streaming-platform',
-    tags: ['React', 'Node.js', 'Express', 'Cinemeta API', 'Trakt Sync'],
-    keyHighlights: [
-      'Trending and genre rows with a featured carousel',
-      'One search box for movies and series',
-      'Season and episode navigation with ratings',
-      'Continue watching and Trakt sync',
-      'Responsive desktop and phone layouts'
-    ],
-    image: '/projects/media.webp',
-    imageBg: '#000000',
-    imageSize: [900, 511],
-    imagePlaceholder: 'movie-discovery'
-  },
-  {
     id: 'aggrify',
     title: 'Aggrify - Grocery Price Comparison',
     description: 'Scrapes grocery prices from 5 quick-commerce stores at once, streams results as they arrive, and includes a Gemini shopping assistant.',
@@ -146,6 +126,26 @@ export const projects: Project[] = [
     imageBg: '#000000',
     imageSize: [900, 422],
     imagePlaceholder: 'aggrify'
+  },
+  {
+    id: 'resume-maker',
+    title: 'ResumeCraft - A Resume Maker',
+    category: 'AI Systems',
+    description: 'A visual resume builder with live preview, multiple templates, a rule-based ATS score and PDF export.',
+    liveUrl: 'https://veerverma828.github.io/Resume-Maker/',
+    githubUrl: 'https://github.com/veerverma828/Resume-Maker',
+    tags: ['React', 'ATS Scoring', 'PDF Export', 'Express'],
+    keyHighlights: [
+      'Form editor with live side-by-side preview',
+      'ATS score with section-wise feedback',
+      'Multiple resume templates and style controls',
+      'Print-ready PDF export',
+      'Mobile-friendly editable workspace'
+    ],
+    image: '/projects/resumecraft.webp',
+    imageBg: '#0a0c17',
+    imageSize: [900, 527],
+    imagePlaceholder: 'resume-builder'
   }
 ];
 
