@@ -107,16 +107,13 @@ export default function Skills() {
     mq.addEventListener('change', onChange);
     return () => mq.removeEventListener('change', onChange);
   }, []);
-  const COLLAPSED_COUNT = isPhone ? 6 : 12;
+  const COLLAPSED_COUNT = isPhone ? 6 : 16;
 
   const categories = [
     { id: 'all', label: 'All Skills' },
     { id: 'genai', label: 'Generative AI / LLMs' },
     { id: 'appdev', label: 'AI App Dev' },
     { id: 'agents', label: 'AI Agents' },
-    { id: 'evaluation', label: 'LLM Evaluation' },
-    { id: 'engineering', label: 'LLM Engineering' },
-    { id: 'security', label: 'AI Security' },
   ];
 
   // The "All" view lists skills in the same order as the tabs.
@@ -133,10 +130,7 @@ export default function Skills() {
     switch (cat) {
       case 'genai': return 'Gen AI / LLMs';
       case 'agents': return 'AI Agents';
-      case 'evaluation': return 'LLM Evaluation';
-      case 'engineering': return 'LLM Engineering';
       case 'appdev': return 'AI App Dev';
-      case 'security': return 'AI Security';
       default: return 'GenAI Systems';
     }
   };
@@ -169,7 +163,7 @@ export default function Skills() {
             Technical <span className="text-emerald-500">skills</span>
           </motion.h2>
           <p className="text-zinc-300 mt-5 max-w-2xl mx-auto text-base leading-relaxed">
-            Tools and techniques across generative AI, agents, evaluation, app development and security.
+            Tools and techniques across generative AI, agents and app development.
           </p>
           <div className="w-16 h-[2px] bg-emerald-500 mx-auto mt-6" />
         </div>

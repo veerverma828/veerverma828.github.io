@@ -13,7 +13,6 @@ export const personalInfo = {
 };
 
 export const skills: Skill[] = [
-  // Generative AI / LLMs
   {
     name: 'LLM APIs',
     techName: 'Generative AI / LLMs',
@@ -50,48 +49,11 @@ export const skills: Skill[] = [
     description: 'Generating vector representations of text for semantic similarity search and clustering.'
   },
   {
-    name: 'Hybrid Search',
-    techName: 'Generative AI / LLMs',
-    category: 'genai',
-    icon: 'Filter',
-    description: 'Blending dense semantic vector search with sparse keyword matching (BM25) for better retrieval.'
-  },
-  {
-    name: 'Grounding & Citations',
-    techName: 'Generative AI / LLMs',
-    category: 'genai',
-    icon: 'FileCheck',
-    description: 'Ensuring LLM answers link directly to verifiable source passages and eliminate hallucinations.'
-  },
-
-  // AI Agents
-  {
     name: 'ReAct Agents',
     techName: 'AI Agents',
     category: 'agents',
     icon: 'Brain',
     description: 'Implementing Reasoning + Acting iterative loops for autonomous multi-step problem solving.'
-  },
-  {
-    name: 'Tool-Using Agents',
-    techName: 'AI Agents',
-    category: 'agents',
-    icon: 'Bot',
-    description: 'Building autonomous agents equipped with custom calculators, web scrapers, and external APIs.'
-  },
-  {
-    name: 'LangGraph',
-    techName: 'AI Agents',
-    category: 'agents',
-    icon: 'GitBranch',
-    description: 'Architecting stateful, multi-agent cyclical graph workflows with branch control and persistence.'
-  },
-  {
-    name: 'Agent Memory',
-    techName: 'AI Agents',
-    category: 'agents',
-    icon: 'Database',
-    description: 'Engineering short-term conversation context buffers and persistent long-term memory stores.'
   },
   {
     name: 'MCP (Model Context Protocol)',
@@ -107,124 +69,6 @@ export const skills: Skill[] = [
     icon: 'UserCheck',
     description: 'Incorporating manual approval gates and user feedback checkpoints into autonomous agent workflows.'
   },
-  {
-    name: 'Claude Code',
-    techName: 'AI Agents',
-    category: 'agents',
-    icon: 'Terminal',
-    description: 'Agentic terminal workflows, multi-file code reasoning, shell execution, and autonomous Git operations.'
-  },
-  {
-    name: 'Google Antigravity',
-    techName: 'AI Agents',
-    category: 'agents',
-    icon: 'Bot',
-    description: 'Autonomous multi-turn agent development, dynamic workspace editing, tool coordination, and iterative validation.'
-  },
-  {
-    name: 'OpenAI Codex',
-    techName: 'AI Agents',
-    category: 'agents',
-    icon: 'Code2',
-    description: 'AI-driven code generation, algorithmic logic synthesis, automated test scaffolding, and code refactoring.'
-  },
-
-  // LLM Evaluation
-  {
-    name: 'Golden Datasets',
-    techName: 'LLM Evaluation',
-    category: 'evaluation',
-    icon: 'Database',
-    description: 'Curating comprehensive ground-truth test datasets to benchmark model behavior and prompt efficacy.'
-  },
-  {
-    name: 'LLM-as-a-Judge',
-    techName: 'LLM Evaluation',
-    category: 'evaluation',
-    icon: 'Scale',
-    description: 'Deploying high-capability evaluator models to systematically rate outputs on accuracy and style.'
-  },
-  {
-    name: 'Error Analysis',
-    techName: 'LLM Evaluation',
-    category: 'evaluation',
-    icon: 'AlertCircle',
-    description: 'Diagnosing model failure modes, hallucinations, edge-case regressions, and prompt drifts.'
-  },
-  {
-    name: 'RAGAS',
-    techName: 'LLM Evaluation',
-    category: 'evaluation',
-    icon: 'Gauge',
-    description: 'Evaluating retrieval and generation pipelines using standardized metrics like faithfulness and relevancy.'
-  },
-  {
-    name: 'Regression Testing',
-    techName: 'LLM Evaluation',
-    category: 'evaluation',
-    icon: 'CheckCircle2',
-    description: 'Automated CI/CD test suites to verify that prompt and model updates preserve existing quality.'
-  },
-  {
-    name: 'Context Precision / Recall',
-    techName: 'LLM Evaluation',
-    category: 'evaluation',
-    icon: 'Target',
-    description: 'Measuring whether the retrieval step surfaces all relevant documents without noisy distractors.'
-  },
-  {
-    name: 'Faithfulness & Answer Relevancy',
-    techName: 'LLM Evaluation',
-    category: 'evaluation',
-    icon: 'ShieldCheck',
-    description: 'Validating that generated answers are grounded strictly in the context and answer user queries.'
-  },
-
-  // LLM Engineering
-  {
-    name: 'Tokenization & Context Windows',
-    techName: 'LLM Engineering',
-    category: 'engineering',
-    icon: 'Layers',
-    description: 'Managing token counts, context window limits, and chunk boundaries across various models.'
-  },
-  {
-    name: 'Streaming & Async APIs',
-    techName: 'LLM Engineering',
-    category: 'engineering',
-    icon: 'Zap',
-    description: 'Implementing token-by-token streaming responses with asynchronous Python and Node.js concurrency.'
-  },
-  {
-    name: 'Cost Optimization',
-    techName: 'LLM Engineering',
-    category: 'engineering',
-    icon: 'Coins',
-    description: 'Minimizing API expenses via prompt compression, smart routing, and selective model usage.'
-  },
-  {
-    name: 'Prompt Caching',
-    techName: 'LLM Engineering',
-    category: 'engineering',
-    icon: 'HardDrive',
-    description: 'Utilizing prompt prefix caching in Anthropic and Gemini to cut latency and API token billing.'
-  },
-  {
-    name: 'Rate-Limit Handling',
-    techName: 'LLM Engineering',
-    category: 'engineering',
-    icon: 'Clock',
-    description: 'Building exponential backoff, jitter, and request retry queues for robust production reliability.'
-  },
-  {
-    name: 'Model Routing',
-    techName: 'LLM Engineering',
-    category: 'engineering',
-    icon: 'Route',
-    description: 'Dynamically routing user requests to small, fast models or heavy reasoning models based on complexity.'
-  },
-
-  // AI Application Development
   {
     name: 'React',
     techName: 'AI Application Development',
@@ -261,49 +105,19 @@ export const skills: Skill[] = [
     description: 'Architecting RESTful endpoints and Server-Sent Events (SSE) for real-time live token streaming.'
   },
   {
-    name: 'Observability',
-    techName: 'AI Application Development',
-    category: 'appdev',
-    icon: 'Eye',
-    description: 'End-to-end tracing, latency tracking, cost analytics, and user session monitoring for LLM calls.'
-  },
-  {
     name: 'MERN Stack',
     techName: 'AI Application Development',
     category: 'appdev',
     icon: 'Laptop',
     description: 'Building modern responsive full-stack applications with MongoDB, Express, React, and Node.js.'
   },
-
-  // AI Security
-  {
-    name: 'Prompt Injection Defense',
-    techName: 'AI Security',
-    category: 'security',
-    icon: 'ShieldAlert',
-    description: 'Guarding LLMs against direct prompt injection and malicious jailbreak attempts.'
-  },
-  {
-    name: 'Indirect Prompt Injection',
-    techName: 'AI Security',
-    category: 'security',
-    icon: 'AlertTriangle',
-    description: 'Protecting agents when parsing untrusted external web pages, emails, or user-uploaded files.'
-  },
   {
     name: 'Guardrails',
-    techName: 'AI Security',
-    category: 'security',
+    techName: 'AI Agents',
+    category: 'agents',
     icon: 'Shield',
     description: 'Enforcing strict safety boundaries, topic restrictions, and policy compliance on model outputs.'
-  },
-  {
-    name: 'Sensitive Information Protection',
-    techName: 'AI Security',
-    category: 'security',
-    icon: 'Lock',
-    description: 'Preventing unintentional leakage of credentials, proprietary code, or private system data.'
-  },
+  }
 ];
 
 export const projects: Project[] = [
