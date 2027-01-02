@@ -193,6 +193,8 @@ export const projects: Project[] = [
       'Appointment status updates with in-app notifications',
       'Doctor profile management'
     ],
+    image: '/projects/docbook.webp',
+    imageSize: [900, 563],
     imagePlaceholder: 'doctor-booking'
   },
   {
