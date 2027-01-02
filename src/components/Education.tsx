@@ -14,6 +14,8 @@ const iconMap: { [key: string]: React.ComponentType<any> } = {
   Bot: Bot,
 };
 
+const schooling = educationHistory.filter((edu) => edu.short);
+
 export default function Education() {
   const [selectedAchievement, setSelectedAchievement] = useState<Achievement | null>(null);
   const [isCertModalOpen, setIsCertModalOpen] = useState<boolean>(false);
@@ -72,7 +74,7 @@ export default function Education() {
             </h3>
 
             <div className="space-y-6 relative border-l border-white/5 pl-6 ml-3">
-              {educationHistory.map((edu, idx) => (
+              {educationHistory.filter((edu) => !edu.short).map((edu, idx) => (
                 <motion.div
                   key={edu.degree}
                   initial={{ opacity: 0, x: -15 }}
@@ -106,6 +108,23 @@ export default function Education() {
                   </div>
                 </motion.div>
               ))}
+
+              <div className="relative group">
+                <div className="absolute -left-[30px] top-1.5 w-3 h-3 rounded-none bg-zinc-950 border border-emerald-500 group-hover:bg-emerald-500 transition-colors" />
+                <div className="p-5 rounded-none bg-zinc-900/40 border border-white/5">
+                  <h4 className="text-base font-bold tracking-tight text-white leading-snug">Schooling</h4>
+                  <p className="text-xs font-semibold text-emerald-400 mt-1 uppercase tracking-wider">
+                    {[...new Set(schooling.map((edu) => edu.institution))].join(' · ')}
+                  </p>
+                  <ul className="mt-3 flex flex-wrap gap-2">
+                    {schooling.map((edu) => (
+                      <li key={edu.degree} className="px-2 py-0.5 bg-zinc-950 border border-white/5 text-[11px] font-bold font-mono text-white uppercase tracking-widest">
+                        {edu.short}: {edu.grade.replace('Percentage: ', '')} ({edu.duration.slice(-4)})
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+              </div>
             </div>
           </div>
 

@@ -249,6 +249,7 @@ export const educationHistory: Education[] = [
   },
   {
     degree: 'Higher Secondary (12th)',
+    short: '12th',
     institution: 'KL International School',
     duration: '2020 – 2021',
     grade: 'Percentage: 80.17%',
@@ -256,6 +257,7 @@ export const educationHistory: Education[] = [
   },
   {
     degree: 'Secondary School (10th)',
+    short: '10th',
     institution: 'KL International School',
     duration: '2018 – 2019',
     grade: 'Percentage: 76%',

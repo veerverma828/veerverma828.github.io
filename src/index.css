@@ -190,7 +190,7 @@ main > section#about { contain-intrinsic-size: auto 1032px; }
 main > section#experience { contain-intrinsic-size: auto 560px; }
 main > section#skills { contain-intrinsic-size: auto 1357px; }
 main > section#projects { contain-intrinsic-size: auto 2192px; }
-main > section#education { contain-intrinsic-size: auto 923px; }
+main > section#education { contain-intrinsic-size: auto 962px; }
 main > section#tech-stack { contain-intrinsic-size: auto 508px; }
 main > section#contact { contain-intrinsic-size: auto 801px; }
 @media (max-width: 1023px) {
@@ -198,7 +198,7 @@ main > section#contact { contain-intrinsic-size: auto 801px; }
   main > section#experience { contain-intrinsic-size: auto 560px; }
   main > section#skills { contain-intrinsic-size: auto 1778px; }
   main > section#projects { contain-intrinsic-size: auto 3184px; }
-  main > section#education { contain-intrinsic-size: auto 1454px; }
+  main > section#education { contain-intrinsic-size: auto 1297px; }
   main > section#tech-stack { contain-intrinsic-size: auto 508px; }
   main > section#contact { contain-intrinsic-size: auto 1357px; }
 }
@@ -207,7 +207,7 @@ main > section#contact { contain-intrinsic-size: auto 801px; }
   main > section#experience { contain-intrinsic-size: auto 1100px; }
   main > section#skills { contain-intrinsic-size: auto 2290px; }
   main > section#projects { contain-intrinsic-size: auto 3460px; }
-  main > section#education { contain-intrinsic-size: auto 1744px; }
+  main > section#education { contain-intrinsic-size: auto 1522px; }
   main > section#tech-stack { contain-intrinsic-size: auto 850px; }
   main > section#contact { contain-intrinsic-size: auto 1503px; }
 }

@@ -24,6 +24,8 @@ export interface Project {
 }
 
 export interface Education {
+  /** Set on school entries: they share one compact card. */
+  short?: string;
   degree: string;
   institution: string;
   duration: string;
