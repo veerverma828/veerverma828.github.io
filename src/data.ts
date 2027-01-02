@@ -183,6 +183,7 @@ export const projects: Project[] = [
     category: 'AI Systems',
     description: 'A doctor appointment booking platform with separate patient, doctor and admin roles.',
     liveUrl: 'https://myproject-sljk.onrender.com',
+    liveNote: 'Free hosting: first load takes about 20 seconds.',
     githubUrl: 'https://github.com/veerverma828/DocBook',
     tags: ['MERN Stack', 'MongoDB', 'Express', 'React', 'Node.js', 'JWT Auth'],
     keyHighlights: [

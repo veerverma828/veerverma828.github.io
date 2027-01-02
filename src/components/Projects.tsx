@@ -223,6 +223,9 @@ export default function Projects() {
                     </ul>
                   </div>
 
+                  {project.liveNote && (
+                    <p className="!mt-auto pt-3 text-[11px] font-mono text-zinc-400">{project.liveNote}</p>
+                  )}
                   {/* Actions Link Row */}
                   <div className="flex items-center space-x-3 pt-3">
                     {project.liveUrl ? (

@@ -14,6 +14,7 @@ export interface Project {
   longDescription?: string;
   liveUrl?: string;
   githubUrl?: string;
+  liveNote?: string; // shown under the buttons
   tags: string[];
   keyHighlights: string[];
   category: 'AI Systems' | 'Full Stack' | 'Frontend' | 'Utility';
