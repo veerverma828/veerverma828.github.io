@@ -212,6 +212,8 @@ export const projects: Project[] = [
       'Continue watching and Trakt sync',
       'Responsive desktop and phone layouts'
     ],
+    image: '/projects/media.webp',
+    imageSize: [900, 511],
     imagePlaceholder: 'movie-discovery'
   },
   {
