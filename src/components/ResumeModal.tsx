@@ -1,5 +1,6 @@
 import { useEffect, useRef } from 'react';
 import { X, Download, ExternalLink, FileText } from 'lucide-react';
+import { useDialogFocus } from '../hooks/useDialogFocus';
 
 interface ResumeModalProps {
   isOpen: boolean;
@@ -13,6 +14,8 @@ export default function ResumeModal({ isOpen, onClose }: ResumeModalProps) {
   // instead of leaving the site.
   const onCloseRef = useRef(onClose);
   onCloseRef.current = onClose;
+
+  const dialogRef = useDialogFocus<HTMLDivElement>(isOpen);
 
   useEffect(() => {
     if (!isOpen) return;
@@ -43,6 +46,8 @@ export default function ResumeModal({ isOpen, onClose }: ResumeModalProps) {
 
   return (
     <div
+      ref={dialogRef}
+      tabIndex={-1}
       role="dialog"
       aria-modal="true"
       aria-label="Resume"

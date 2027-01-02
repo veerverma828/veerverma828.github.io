@@ -25,7 +25,7 @@ export default function Footer() {
             <p className="text-xs text-zinc-400">
               Designed &amp; built by <span className="font-semibold text-emerald-400">{personalInfo.name}</span>.
             </p>
-            <p className="text-[11px] text-zinc-500 font-mono uppercase tracking-wider">
+            <p className="text-[11px] text-zinc-400 font-mono uppercase tracking-wider">
               &copy; {currentYear} Veer Verma
             </p>
           </div>

@@ -304,7 +304,7 @@ export default function Education() {
                         <button
                           onClick={() => handleOpenCert(ach)}
                           className="inline-flex items-center justify-center min-h-[44px] min-w-[44px] space-x-1.5 px-3 py-2.5 bg-zinc-950 border border-white/10 text-zinc-300 hover:text-white hover:border-emerald-500/50 font-mono text-[11px] font-bold uppercase tracking-wider transition-all"
-                          aria-label="Open certificate in fullscreen viewer"
+                          aria-label="Inspect certificate in fullscreen"
                         >
                           <Eye className="w-3.5 h-3.5 text-emerald-400" />
                           <span className="hidden sm:inline">Inspect</span>

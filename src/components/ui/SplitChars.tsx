@@ -14,12 +14,13 @@ interface SplitCharsProps {
  * compositor. The previous version used JavaScript-driven animation for the rise, which froze whenever
  * the main thread was busy (for example while the page sections were being rendered).
  *
- * The wrapper carries the accessible name so screen readers hear the word once, not letter by letter.
+ * A hidden copy of the word carries the accessible name so screen readers hear the word once, not letter by letter.
  */
 export default function SplitChars({ text, delay = 0, stagger = 0.05, gradient, className = '' }: SplitCharsProps) {
   const chars = Array.from(text);
   return (
-    <span aria-label={text} className={`inline-block ${className}`}>
+    <span className={`inline-block ${className}`}>
+      <span className="sr-only">{text}</span>
       {chars.map((ch, i) => {
         let color: string | undefined;
         if (gradient) {

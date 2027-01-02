@@ -46,6 +46,15 @@ export default function Header({ onOpenResume }: HeaderProps) {
     return () => window.removeEventListener('scroll', handleScroll);
   }, []);
 
+  useEffect(() => {
+    if (!isOpen) return;
+    const onKey = (e: KeyboardEvent) => {
+      if (e.key === 'Escape') setIsOpen(false);
+    };
+    window.addEventListener('keydown', onKey);
+    return () => window.removeEventListener('keydown', onKey);
+  }, [isOpen]);
+
   const handleNavClick = (e: React.MouseEvent<HTMLAnchorElement>, href: string) => {
     e.preventDefault();
     setIsOpen(false);
@@ -209,7 +218,7 @@ export default function Header({ onOpenResume }: HeaderProps) {
                   className="w-full flex items-center justify-center space-x-2 px-4 py-3 rounded-none bg-emerald-500 text-black font-bold text-xs uppercase tracking-wider transition-all"
                 >
                   <FileText className="w-4 h-4" />
-                  <span>Resume Workspace</span>
+                  <span>Resume</span>
                 </button>
                 <div className="flex justify-around items-center pt-2">
                   <a

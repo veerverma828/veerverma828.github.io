@@ -161,7 +161,6 @@ export default function Contact() {
                   <a
                     href={`mailto:${personalInfo.email}`}
                     className="min-w-0 flex-1 group"
-                    aria-label={`Email ${personalInfo.email}`}
                   >
                     <span className="block text-[11px] font-black uppercase text-zinc-400 tracking-widest font-mono">Email</span>
                     <span className="block text-sm font-semibold text-white group-hover:text-emerald-400 transition-colors break-words">
@@ -184,7 +183,6 @@ export default function Contact() {
                   <a
                     href={`tel:${personalInfo.phone}`}
                     className="flex items-center gap-4 py-4 group"
-                    aria-label={`Call ${personalInfo.phone}`}
                   >
                     <span className="p-3 bg-zinc-950 text-emerald-400 border border-white/5 shrink-0 group-hover:bg-emerald-500 group-hover:text-black transition-colors">
                       <Phone className="w-4 h-4" />
@@ -206,7 +204,6 @@ export default function Contact() {
                     target="_blank"
                     rel="noopener noreferrer"
                     data-cursor-label="WhatsApp"
-                    aria-label="Connect with Veer Verma on WhatsApp (opens in a new tab)"
                     className="flex items-center gap-4 py-4 group"
                   >
                     <span className="p-3 bg-zinc-950 text-[#25D366] border border-white/5 shrink-0 group-hover:bg-[#25D366] group-hover:text-black transition-colors">
@@ -218,6 +215,7 @@ export default function Contact() {
                         Connect with me
                       </span>
                     </span>
+                    <span className="sr-only">(opens in a new tab)</span>
                     <ArrowUpRight className="w-4 h-4 shrink-0 text-zinc-500 group-hover:text-[#25D366] transition-colors" />
                   </a>
                 </li>

@@ -1,4 +1,5 @@
 import React, { useState, useEffect } from 'react';
+import { useDialogFocus } from '../hooks/useDialogFocus';
 import { motion, AnimatePresence } from 'motion/react';
 import { 
   X, 
@@ -18,6 +19,8 @@ interface CertificateModalProps {
 export default function CertificateModal({ achievement, isOpen, onClose }: CertificateModalProps) {
   const [certImage, setCertImage] = useState<string>('/certificate.png');
   const [isZoomed, setIsZoomed] = useState<boolean>(false);
+
+  const dialogRef = useDialogFocus<HTMLDivElement>(isOpen && !!achievement);
 
   useEffect(() => {
     if (achievement) {
@@ -47,6 +50,8 @@ export default function CertificateModal({ achievement, isOpen, onClose }: Certi
   return (
     <AnimatePresence>
       <div
+        ref={dialogRef}
+        tabIndex={-1}
         role="dialog"
         aria-modal="true"
         aria-label={`${achievement.title} certificate`}
@@ -99,7 +104,7 @@ export default function CertificateModal({ achievement, isOpen, onClose }: Certi
           <div className="p-6 overflow-y-auto space-y-6 flex-1">
             
             {/* Certificate Display Screen / Preview Canvas */}
-            <div className="relative group bg-zinc-900 border border-white/10 rounded-none overflow-hidden p-4 min-h-[320px] flex items-center justify-center">
+            <div className="relative group bg-zinc-900 border border-white/10 rounded-none overflow-hidden p-3 sm:p-4 sm:min-h-[320px] flex items-center justify-center">
               <div className="relative w-full flex flex-col items-center">
                 <img
                   src={certImage}
@@ -114,10 +119,10 @@ export default function CertificateModal({ achievement, isOpen, onClose }: Certi
                 />
                 
                 {/* Image Action Overlay Toolbar */}
-                <div className="mt-3 flex items-center space-x-3">
+                <div className="mt-3 flex flex-wrap items-center justify-center gap-2 sm:gap-3">
                   <button
                     onClick={() => setIsZoomed(!isZoomed)}
-                    className="inline-flex items-center space-x-1.5 px-3 py-1.5 text-xs font-mono font-semibold bg-zinc-950 border border-white/20 text-zinc-300 hover:text-white hover:border-emerald-500/50"
+                    className="inline-flex items-center space-x-1.5 min-h-[44px] sm:min-h-0 px-3 py-1.5 text-xs font-mono font-semibold bg-zinc-950 border border-white/20 text-zinc-300 hover:text-white hover:border-emerald-500/50"
                   >
                     <Maximize2 className="w-3.5 h-3.5 text-emerald-400" />
                     <span>{isZoomed ? 'Zoom Out' : 'Zoom In'}</span>
@@ -127,10 +132,10 @@ export default function CertificateModal({ achievement, isOpen, onClose }: Certi
                     href={certImage}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="inline-flex items-center space-x-1.5 px-3 py-1.5 text-xs font-mono font-semibold bg-zinc-950 border border-white/20 text-zinc-300 hover:text-white hover:border-emerald-500/50"
+                    className="inline-flex items-center space-x-1.5 min-h-[44px] sm:min-h-0 px-3 py-1.5 text-xs font-mono font-semibold bg-zinc-950 border border-white/20 text-zinc-300 hover:text-white hover:border-emerald-500/50"
                   >
                     <ExternalLink className="w-3.5 h-3.5 text-emerald-400" />
-                    <span>Open High Resolution Image</span>
+                    <span>Open full image</span>
                   </a>
 
                   {achievement.verificationUrl && (
@@ -138,7 +143,7 @@ export default function CertificateModal({ achievement, isOpen, onClose }: Certi
                       href={achievement.verificationUrl}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="inline-flex items-center space-x-1.5 px-3 py-1.5 text-xs font-mono font-semibold bg-emerald-500 text-black hover:bg-emerald-400"
+                      className="inline-flex items-center space-x-1.5 min-h-[44px] sm:min-h-0 px-3 py-1.5 text-xs font-mono font-semibold bg-emerald-500 text-black hover:bg-emerald-400"
                     >
                       <CheckCircle2 className="w-3.5 h-3.5" />
                       <span>Verify on Kaggle</span>
