@@ -170,7 +170,9 @@ export default function Projects() {
                 {/* Visual Mockup Container (Interactive SVG replacement for images) */}
                 <div aria-hidden="true" className="p-4 bg-zinc-950 rounded-none relative overflow-hidden border-b border-white/5">
                   {project.image ? (
-                    <img src={project.image} alt="" width={project.imageSize?.[0]} height={project.imageSize?.[1]} loading="lazy" className="block w-full h-auto rounded-xl border border-slate-800" />
+                    <img src={project.image} alt="" width={project.imageSize?.[0]} height={project.imageSize?.[1]} loading="lazy" className={`block w-full h-auto aspect-video rounded-xl border border-slate-800 ${
+                        project.imageFit === 'contain' ? 'object-contain bg-black' : 'object-cover object-top'
+                      }`} />
                   ) : (
                     renderVisualMockup(project.imagePlaceholder, project.title)
                   )}

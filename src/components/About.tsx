@@ -150,7 +150,7 @@ export default function About() {
                       <div className="p-2 bg-emerald-500/10 text-emerald-400 group-hover:bg-emerald-500/20 group-hover:text-emerald-300 transition-all">
                         <IconComponent className="w-4 h-4" />
                       </div>
-                      <span className="text-2xl font-black text-white font-mono tracking-tight">{stat.value}</span>
+                      <span className="text-xl font-black text-white font-mono tracking-tight">{stat.value}</span>
                     </div>
                     <p className="text-xs font-bold text-zinc-300 tracking-widest uppercase">{stat.label}</p>
                     <p className="text-[11px] text-zinc-400 mt-0.5">{stat.description}</p>

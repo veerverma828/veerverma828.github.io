@@ -139,6 +139,7 @@ export const projects: Project[] = [
     category: 'AI Systems',
     image: '/projects/aggrify.webp',
     imageSize: [900, 422],
+    imageFit: 'contain',
     imagePlaceholder: 'aggrify'
   }
 ];

@@ -16,6 +16,8 @@ export interface Project {
   category: 'AI Systems' | 'Full Stack' | 'Frontend' | 'Utility';
   image?: string; // screenshot in public/, shown instead of the CSS mockup
   imageSize?: [number, number];
+  /** Wide screenshots that must not lose their sides are fitted inside the frame instead of cropped. */
+  imageFit?: 'contain';
   imagePlaceholder: string; // descriptive content to render a premium visual card graphic
 }
 

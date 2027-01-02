@@ -186,27 +186,27 @@ main > section:not(#hero) {
   content-visibility: auto;
   contain-intrinsic-size: auto 908px;
 }
-main > section#about { contain-intrinsic-size: auto 1032px; }
-main > section#experience { contain-intrinsic-size: auto 560px; }
+main > section#about { contain-intrinsic-size: auto 1224px; }
+main > section#experience { contain-intrinsic-size: auto 577px; }
 main > section#skills { contain-intrinsic-size: auto 629px; }
-main > section#projects { contain-intrinsic-size: auto 2192px; }
+main > section#projects { contain-intrinsic-size: auto 2338px; }
 main > section#education { contain-intrinsic-size: auto 962px; }
-main > section#contact { contain-intrinsic-size: auto 801px; }
+main > section#contact { contain-intrinsic-size: auto 995px; }
 @media (max-width: 1023px) {
-  main > section#about { contain-intrinsic-size: auto 1157px; }
-  main > section#experience { contain-intrinsic-size: auto 560px; }
+  main > section#about { contain-intrinsic-size: auto 1349px; }
+  main > section#experience { contain-intrinsic-size: auto 650px; }
   main > section#skills { contain-intrinsic-size: auto 927px; }
-  main > section#projects { contain-intrinsic-size: auto 3184px; }
+  main > section#projects { contain-intrinsic-size: auto 3246px; }
   main > section#education { contain-intrinsic-size: auto 1297px; }
-  main > section#contact { contain-intrinsic-size: auto 1357px; }
+  main > section#contact { contain-intrinsic-size: auto 1627px; }
 }
 @media (max-width: 639px) {
-  main > section#about { contain-intrinsic-size: auto 1706px; }
-  main > section#experience { contain-intrinsic-size: auto 1100px; }
+  main > section#about { contain-intrinsic-size: auto 1738px; }
+  main > section#experience { contain-intrinsic-size: auto 1029px; }
   main > section#skills { contain-intrinsic-size: auto 1081px; }
-  main > section#projects { contain-intrinsic-size: auto 3460px; }
+  main > section#projects { contain-intrinsic-size: auto 3208px; }
   main > section#education { contain-intrinsic-size: auto 1522px; }
-  main > section#contact { contain-intrinsic-size: auto 1503px; }
+  main > section#contact { contain-intrinsic-size: auto 1750px; }
 }
 
 /* Set before a jump to a section: every section needs its real height, or the scroll lands off target. */
