@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import { motion } from 'motion/react';
-import { ArrowRight, Mail, Wrench } from 'lucide-react';
+import { Wrench } from 'lucide-react';
 
 const ICON_BASE = 'https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons';
 // AI tool logos (devicon has none of these). Version is pinned.
@@ -78,21 +78,6 @@ export default function TechStack() {
             <Logo key={l.name} {...l} />
           ))}
         </motion.ul>
-
-        <div className="mt-14 flex flex-wrap items-center justify-center gap-4">
-          <a
-            href="#projects"
-            className="inline-flex items-center gap-2 px-6 py-3.5 border border-white/20 hover:border-emerald-500/60 text-white text-xs font-bold uppercase tracking-widest transition-colors"
-          >
-            See my work <ArrowRight className="w-4 h-4" />
-          </a>
-          <a
-            href="#contact"
-            className="inline-flex items-center gap-2 px-6 py-3.5 bg-emerald-500 hover:bg-emerald-400 text-black text-xs font-bold uppercase tracking-widest transition-colors"
-          >
-            Hire me <Mail className="w-4 h-4" />
-          </a>
-        </div>
       </div>
     </section>
   );
