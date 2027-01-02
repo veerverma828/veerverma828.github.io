@@ -88,6 +88,25 @@ export const projects: Project[] = [
     imagePlaceholder: 'nova-share'
   },
   {
+    id: 'aggrify',
+    title: 'Aggrify - Grocery Price Comparison',
+    description: 'Scrapes grocery prices from 5 quick-commerce stores at once, streams results as they arrive, and includes a Gemini shopping assistant.',
+    githubUrl: 'https://github.com/veerverma828/Aggrify',
+    tags: ['React', 'Express', 'Playwright', 'Gemini', 'SSE Streaming'],
+    keyHighlights: [
+      '5 stores scraped concurrently: Blinkit, Zepto, Instamart, JioMart, Flipkart',
+      'Results stream to the UI over Server-Sent Events',
+      'Matches the same product across stores by name and unit',
+      'Gemini assistant for basket optimization',
+      'Flags discounts above 70% as suspicious'
+    ],
+    category: 'AI Systems',
+    image: '/projects/aggrify.webp',
+    imageBg: '#000000',
+    imageSize: [900, 422],
+    imagePlaceholder: 'aggrify'
+  },
+  {
     id: 'doc-booking',
     title: 'Doctor Appointment Booking System',
     category: 'AI Systems',
@@ -107,25 +126,6 @@ export const projects: Project[] = [
     imageBg: '#ffffff',
     imageSize: [900, 563],
     imagePlaceholder: 'doctor-booking'
-  },
-  {
-    id: 'aggrify',
-    title: 'Aggrify - Grocery Price Comparison',
-    description: 'Scrapes grocery prices from 5 quick-commerce stores at once, streams results as they arrive, and includes a Gemini shopping assistant.',
-    githubUrl: 'https://github.com/veerverma828/Aggrify',
-    tags: ['React', 'Express', 'Playwright', 'Gemini', 'SSE Streaming'],
-    keyHighlights: [
-      '5 stores scraped concurrently: Blinkit, Zepto, Instamart, JioMart, Flipkart',
-      'Results stream to the UI over Server-Sent Events',
-      'Matches the same product across stores by name and unit',
-      'Gemini assistant for basket optimization',
-      'Flags discounts above 70% as suspicious'
-    ],
-    category: 'AI Systems',
-    image: '/projects/aggrify.webp',
-    imageBg: '#000000',
-    imageSize: [900, 422],
-    imagePlaceholder: 'aggrify'
   },
   {
     id: 'resume-maker',
