@@ -14,7 +14,6 @@ const hints: Record<string, string> = {
   skills: 'Skills across AI domains.',
   projects: 'Every card links to its code.',
   education: 'B.Tech CSE (DS), CGPA 7.72.',
-  'why-work-with-me': 'What I bring to a team.',
   'tech-stack': 'The tools I build with.',
   contact: "Let's build something together.",
 };

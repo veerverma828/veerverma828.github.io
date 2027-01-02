@@ -191,7 +191,6 @@ main > section#experience { contain-intrinsic-size: auto 560px; }
 main > section#skills { contain-intrinsic-size: auto 1357px; }
 main > section#projects { contain-intrinsic-size: auto 2192px; }
 main > section#education { contain-intrinsic-size: auto 923px; }
-main > section#why-work-with-me { contain-intrinsic-size: auto 819px; }
 main > section#tech-stack { contain-intrinsic-size: auto 508px; }
 main > section#contact { contain-intrinsic-size: auto 801px; }
 @media (max-width: 1023px) {
@@ -200,7 +199,6 @@ main > section#contact { contain-intrinsic-size: auto 801px; }
   main > section#skills { contain-intrinsic-size: auto 1778px; }
   main > section#projects { contain-intrinsic-size: auto 3184px; }
   main > section#education { contain-intrinsic-size: auto 1454px; }
-  main > section#why-work-with-me { contain-intrinsic-size: auto 1136px; }
   main > section#tech-stack { contain-intrinsic-size: auto 508px; }
   main > section#contact { contain-intrinsic-size: auto 1357px; }
 }
@@ -210,7 +208,6 @@ main > section#contact { contain-intrinsic-size: auto 801px; }
   main > section#skills { contain-intrinsic-size: auto 2290px; }
   main > section#projects { contain-intrinsic-size: auto 3460px; }
   main > section#education { contain-intrinsic-size: auto 1744px; }
-  main > section#why-work-with-me { contain-intrinsic-size: auto 2084px; }
   main > section#tech-stack { contain-intrinsic-size: auto 850px; }
   main > section#contact { contain-intrinsic-size: auto 1503px; }
 }

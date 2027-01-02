@@ -2,7 +2,7 @@ import { Skill, Project, Education, Achievement, TimelineEvent } from './types';
 
 export const personalInfo = {
   name: 'Veer Verma',
-  title: 'AI Engineer Specialized in Full Stack',
+  title: 'GenAI & Full-Stack Developer',
   location: 'Meerut, India',
   email: 'veerverma828@gmail.com',
   phone: '+91 7983773466',
@@ -511,38 +511,5 @@ export const timelineEvents: TimelineEvent[] = [
     icon: 'CheckCircle',
     type: 'milestone'
   }
-];
-
-export const whyWorkWithMe = [
-  {
-    title: 'Autonomous AI Agents',
-    description: 'I design multi-agent workflows and autonomous tool-calling agents that solve multi-step reasoning problems.',
-    icon: 'Brain',
-  },
-  {
-    title: 'RAG & Vector Search',
-    description: 'I build accurate Retrieval-Augmented Generation systems using vector embeddings and contextual knowledge stores.',
-    icon: 'Sparkles',
-  },
-  {
-    title: 'LLM Orchestration',
-    description: 'I integrate Gemini, Claude, and OpenAI models with function calling and structured outputs.',
-    icon: 'Cpu',
-  },
-  {
-    title: 'Full-Stack AI-Native Apps',
-    description: 'I connect powerful AI backends (Node/FastAPI) with fast, responsive React user interfaces.',
-    icon: 'Workflow',
-  },
-  {
-    title: 'Clean & Modular Code',
-    description: 'I write structured, well-documented TypeScript and Python code built for maintainability and speed.',
-    icon: 'FileCode',
-  },
-  {
-    title: 'System Optimization',
-    description: 'I optimize AI request latency, debounced searches, and API rate limits to keep apps responsive.',
-    icon: 'CheckCircle2',
-  },
 ];
 

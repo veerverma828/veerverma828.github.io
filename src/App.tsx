@@ -21,7 +21,6 @@ const Experience = lazy(() => import('./components/Experience'));
 const Skills = lazy(() => import('./components/Skills'));
 const Projects = lazy(() => import('./components/Projects'));
 const Education = lazy(() => import('./components/Education'));
-const WhyWorkWithMe = lazy(() => import('./components/WhyWorkWithMe'));
 const TechStack = lazy(() => import('./components/TechStack'));
 const Contact = lazy(() => import('./components/Contact'));
 const BotCompanion = lazy(() => import('./components/BotCompanion'));
@@ -86,7 +85,6 @@ export default function App() {
         <LazySection id="skills" ready={belowFoldReady}><Skills /></LazySection>
         <LazySection id="projects" ready={belowFoldReady}><Projects /></LazySection>
         <LazySection id="education" ready={belowFoldReady}><Education /></LazySection>
-        <LazySection id="why-work-with-me" ready={belowFoldReady}><WhyWorkWithMe /></LazySection>
         <LazySection id="tech-stack" ready={belowFoldReady}><TechStack /></LazySection>
         <LazySection id="contact" ready={belowFoldReady}><Contact /></LazySection>
       </main>
