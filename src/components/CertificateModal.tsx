@@ -1,4 +1,5 @@
 import React, { useState, useEffect } from 'react';
+import { createPortal } from 'react-dom';
 import { useDialogFocus } from '../hooks/useDialogFocus';
 import { motion, AnimatePresence } from 'motion/react';
 import { 
@@ -47,7 +48,8 @@ export default function CertificateModal({ achievement, isOpen, onClose }: Certi
 
   if (!isOpen || !achievement) return null;
 
-  return (
+  // Rendered on <body>: inside a section, `content-visibility` would pin "fixed" to the section, not the screen.
+  return createPortal(
     <AnimatePresence>
       <div
         ref={dialogRef}
@@ -106,17 +108,20 @@ export default function CertificateModal({ achievement, isOpen, onClose }: Certi
             {/* Certificate Display Screen / Preview Canvas */}
             <div className="relative group bg-zinc-900 border border-white/10 rounded-none overflow-hidden p-3 sm:p-4 sm:min-h-[320px] flex items-center justify-center">
               <div className="relative w-full flex flex-col items-center">
-                <img
-                  src={certImage}
-                  alt={`${achievement.title} Certificate`}
-                  className={`max-w-full rounded border border-white/10 shadow-xl object-contain transition-transform duration-300 ${
-                    isZoomed ? 'scale-125 cursor-zoom-out' : 'max-h-[500px] cursor-zoom-in'
-                  }`}
-                  onClick={() => setIsZoomed(!isZoomed)}
-                  onError={() => {
-                    setCertImage('/certificate.svg');
-                  }}
-                />
+                {/* Zoomed in, the image is wider than the box and can be swiped around. */}
+                <div className="w-full overflow-auto">
+                  <img
+                    src={certImage}
+                    alt={`${achievement.title} Certificate`}
+                    className={`block mx-auto rounded border border-white/10 shadow-xl object-contain ${
+                      isZoomed ? 'w-[220%] max-w-none cursor-zoom-out' : 'max-w-full max-h-[500px] cursor-zoom-in'
+                    }`}
+                    onClick={() => setIsZoomed(!isZoomed)}
+                    onError={() => {
+                      setCertImage('/certificate.svg');
+                    }}
+                  />
+                </div>
                 
                 {/* Image Action Overlay Toolbar */}
                 <div className="mt-3 flex flex-wrap items-center justify-center gap-2 sm:gap-3">
@@ -213,6 +218,7 @@ export default function CertificateModal({ achievement, isOpen, onClose }: Certi
           </div>
         </motion.div>
       </div>
-    </AnimatePresence>
+    </AnimatePresence>,
+    document.body,
   );
 }
