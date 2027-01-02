@@ -1,10 +1,6 @@
-export interface Skill {
-  name: string;
-  techName?: string;
-  category: string;
-  icon: string; // name of Lucide icon or custom SVG key
-  description?: string;
-  level?: number; // percentage or descriptive label
+export interface SkillGroup {
+  title: string;
+  skills: string[];
 }
 
 export interface Project {

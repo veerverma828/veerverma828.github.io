@@ -14,8 +14,8 @@ export default function Header({ onOpenResume }: HeaderProps) {
 
   const navItems = [
     { name: 'About', href: '#about' },
-    { name: 'Skills', href: '#skills' },
     { name: 'Projects', href: '#projects' },
+    { name: 'Skills', href: '#skills' },
     { name: 'Education', href: '#education' },
     { name: 'Contact', href: '#contact' },
   ];
@@ -25,7 +25,7 @@ export default function Header({ onOpenResume }: HeaderProps) {
       setScrolled(window.scrollY > 20);
 
       // Simple active link detection
-      const sections = ['hero', 'about', 'skills', 'projects', 'education', 'contact'];
+      const sections = ['hero', 'about', 'projects', 'skills', 'education', 'contact'];
       const scrollPosition = window.scrollY + 120;
 
       for (const section of sections) {

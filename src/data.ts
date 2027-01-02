@@ -1,4 +1,4 @@
-import { Skill, Project, Education, Achievement, TimelineEvent } from './types';
+import { SkillGroup, Project, Education, Achievement, TimelineEvent } from './types';
 
 export const personalInfo = {
   name: 'Veer Verma',
@@ -12,112 +12,19 @@ export const personalInfo = {
   headline: 'Building modern web apps and smart AI solutions that solve real-world problems.',
 };
 
-export const skills: Skill[] = [
+export const skillGroups: SkillGroup[] = [
   {
-    name: 'LLM APIs',
-    techName: 'Generative AI / LLMs',
-    category: 'genai',
-    icon: 'Cpu',
-    description: 'Integrating foundation models via OpenAI, Gemini, Anthropic, and open-source API endpoints.'
+    title: 'Generative AI / LLMs',
+    skills: ['LLM APIs', 'Prompt Engineering', 'Function/Tool Calling', 'RAG', 'Embeddings'],
   },
   {
-    name: 'Prompt Engineering',
-    techName: 'Generative AI / LLMs',
-    category: 'genai',
-    icon: 'Sparkles',
-    description: 'Designing system prompts, few-shot templates, and chain-of-thought instructions for high accuracy.'
+    title: 'AI Agents',
+    skills: ['ReAct Agents', 'MCP', 'Human-in-the-Loop', 'Guardrails', 'Claude', 'Codex', 'Antigravity'],
   },
   {
-    name: 'Function/Tool Calling',
-    techName: 'Generative AI / LLMs',
-    category: 'genai',
-    icon: 'Code2',
-    description: 'Enabling LLMs to invoke external software functions, query databases, and execute APIs.'
+    title: 'App Development',
+    skills: ['Python', 'FastAPI', 'JavaScript', 'React', 'Tailwind CSS', 'MERN Stack', 'REST APIs & SSE', 'Git'],
   },
-  {
-    name: 'RAG (Retrieval-Augmented Generation)',
-    techName: 'Generative AI / LLMs',
-    category: 'genai',
-    icon: 'Search',
-    description: 'Connecting AI to custom documents, PDFs, and knowledge bases for grounded, factual answers.'
-  },
-  {
-    name: 'Embeddings',
-    techName: 'Generative AI / LLMs',
-    category: 'genai',
-    icon: 'Layers',
-    description: 'Generating vector representations of text for semantic similarity search and clustering.'
-  },
-  {
-    name: 'ReAct Agents',
-    techName: 'AI Agents',
-    category: 'agents',
-    icon: 'Brain',
-    description: 'Implementing Reasoning + Acting iterative loops for autonomous multi-step problem solving.'
-  },
-  {
-    name: 'MCP (Model Context Protocol)',
-    techName: 'AI Agents',
-    category: 'agents',
-    icon: 'Server',
-    description: 'Connecting AI models to external tools, local files, and enterprise databases via the open MCP standard.'
-  },
-  {
-    name: 'Human-in-the-Loop',
-    techName: 'AI Agents',
-    category: 'agents',
-    icon: 'UserCheck',
-    description: 'Incorporating manual approval gates and user feedback checkpoints into autonomous agent workflows.'
-  },
-  {
-    name: 'React',
-    techName: 'AI Application Development',
-    category: 'appdev',
-    icon: 'Code2',
-    description: 'Building responsive, component-driven user interfaces that put AI features in front of real users.'
-  },
-  {
-    name: 'Tailwind CSS',
-    techName: 'AI Application Development',
-    category: 'appdev',
-    icon: 'Wand2',
-    description: 'Styling fast, consistent and accessible interfaces with utility classes and design tokens.'
-  },
-  {
-    name: 'Python',
-    techName: 'AI Application Development',
-    category: 'appdev',
-    icon: 'Terminal',
-    description: 'Core programming language for building AI pipelines, agent frameworks, and backend data processing.'
-  },
-  {
-    name: 'FastAPI',
-    techName: 'AI Application Development',
-    category: 'appdev',
-    icon: 'Zap',
-    description: 'Asynchronous Python web framework for AI REST APIs.'
-  },
-  {
-    name: 'REST APIs & SSE',
-    techName: 'AI Application Development',
-    category: 'appdev',
-    icon: 'Radio',
-    description: 'Architecting RESTful endpoints and Server-Sent Events (SSE) for real-time live token streaming.'
-  },
-  {
-    name: 'MERN Stack',
-    techName: 'AI Application Development',
-    category: 'appdev',
-    icon: 'Laptop',
-    description: 'Building modern responsive full-stack applications with MongoDB, Express, React, and Node.js.'
-  },
-  {
-    name: 'Guardrails',
-    techName: 'AI Agents',
-    category: 'agents',
-    icon: 'Shield',
-    description: 'Enforcing strict safety boundaries, topic restrictions, and policy compliance on model outputs.'
-  }
 ];
 
 export const projects: Project[] = [
