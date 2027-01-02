@@ -43,6 +43,7 @@ export const projects: Project[] = [
       'Runs fully local: Qwen 2.5 7B and embeddings via Ollama, vectors in ChromaDB'
     ],
     image: '/projects/querywise.webp',
+    imageBg: '#17191a',
     imageSize: [900, 569],
     imagePlaceholder: 'querywise'
   },
@@ -62,6 +63,7 @@ export const projects: Project[] = [
       'Web app and Android app from one codebase'
     ],
     image: '/projects/novashare.webp',
+    imageBg: '#04050c',
     imageSize: [900, 563],
     imagePlaceholder: 'nova-share'
   },
@@ -81,6 +83,7 @@ export const projects: Project[] = [
       'Mobile-friendly editable workspace'
     ],
     image: '/projects/resumecraft.webp',
+    imageBg: '#0a0c17',
     imageSize: [900, 527],
     imagePlaceholder: 'resume-builder'
   },
@@ -101,6 +104,7 @@ export const projects: Project[] = [
       'Doctor profile management'
     ],
     image: '/projects/docbook.webp',
+    imageBg: '#ffffff',
     imageSize: [900, 563],
     imagePlaceholder: 'doctor-booking'
   },
@@ -120,6 +124,7 @@ export const projects: Project[] = [
       'Responsive desktop and phone layouts'
     ],
     image: '/projects/media.webp',
+    imageBg: '#000000',
     imageSize: [900, 511],
     imagePlaceholder: 'movie-discovery'
   },
@@ -138,8 +143,8 @@ export const projects: Project[] = [
     ],
     category: 'AI Systems',
     image: '/projects/aggrify.webp',
+    imageBg: '#000000',
     imageSize: [900, 422],
-    imageFit: 'contain',
     imagePlaceholder: 'aggrify'
   }
 ];
